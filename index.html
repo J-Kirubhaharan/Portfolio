@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kirubhaharan Joseph Abraham — Data Scientist, Data Engineer & ML Engineer specializing in RAG, GenAI, and scalable data platforms." />
+  <meta name="author" content="Kirubhaharan Joseph Abraham" />
+  <title>Kirubhaharan Joseph Abraham — Data Scientist & ML Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+  <canvas id="neuralCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand">
+      <span class="nav__mark">KJ</span>
+      <span class="nav__name">Kirubhaharan</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--small nav__cta">Get in touch</a>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__grid">
+        <div class="hero__inner reveal">
+          <p class="hero__eyebrow">
+            <span class="status-dot"></span> Available for 2025–2027 internships &amp; research
+          </p>
+          <h1 class="hero__title">
+            <span class="line">Kirubhaharan</span>
+            <span class="line gradient-text">Joseph Abraham</span>
+          </h1>
+          <p class="hero__role">
+            Data Scientist <span class="sep">/</span> Data Engineer <span class="sep">/</span> ML Engineer
+          </p>
+          <p class="hero__lede">
+            I build intelligent, production-grade data systems — from <strong>RAG &amp; GenAI</strong>
+            pipelines to scalable <strong>data lakes</strong> and <strong>ML</strong> models that turn
+            raw signals into grounded, measurable decisions.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="Kirubhaharan_Resume_New.pdf" target="_blank" rel="noopener" class="btn btn--ghost">
+              Download résumé
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            </a>
+          </div>
+          <div class="hero__meta">
+            <span>📍 Boston, MA</span>
+            <span class="dot">•</span>
+            <span>MS Data Science @ Northeastern</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="portrait">
+            <div class="portrait__ring"></div>
+            <div class="portrait__glow"></div>
+            <div class="portrait__frame">
+              <img src="profile.jpg?v=2" alt="Kirubhaharan Joseph Abraham"
+                   onerror="this.style.display='none';this.parentNode.classList.add('portrait__frame--empty');" />
+              <span class="portrait__initials">KJ</span>
+            </div>
+            <!-- orbiting ML/data nodes -->
+            <div class="orbit orbit--1"><span class="chip">Σ</span></div>
+            <div class="orbit orbit--2"><span class="chip">{ }</span></div>
+            <div class="orbit orbit--3"><span class="chip">∂</span></div>
+            <!-- floating labels -->
+            <span class="float-tag float-tag--a">RAG</span>
+            <span class="float-tag float-tag--b">PyTorch</span>
+            <span class="float-tag float-tag--c">Spark</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-target="40" data-suffix="%">0</span>
+          <span class="stat__label">Relevance lift on resume matching</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="0.88" data-decimals="2">0</span>
+          <span class="stat__label">F1 toxicity classifier</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="145" data-suffix="K+">0</span>
+          <span class="stat__label">Observations forecasted</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="1">0</span>
+          <span class="stat__label">Research publication</span>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span class="marquee__dot">✦</span>
+        <span>RAG</span><span class="marquee__dot">✦</span>
+        <span>PyTorch</span><span class="marquee__dot">✦</span>
+        <span>Apache Spark</span><span class="marquee__dot">✦</span>
+        <span>LLaMA</span><span class="marquee__dot">✦</span>
+        <span>FAISS</span><span class="marquee__dot">✦</span>
+        <span>TensorFlow</span><span class="marquee__dot">✦</span>
+        <span>Snowflake</span><span class="marquee__dot">✦</span>
+        <span>Airflow</span><span class="marquee__dot">✦</span>
+        <span>AWS</span><span class="marquee__dot">✦</span>
+        <span>Delta Lake</span><span class="marquee__dot">✦</span>
+        <span>Kafka</span><span class="marquee__dot">✦</span>
+        <span>Embeddings</span><span class="marquee__dot">✦</span>
+        <span>Databricks</span><span class="marquee__dot">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span>Python</span><span class="marquee__dot">✦</span>
+        <span>RAG</span><span class="marquee__dot">✦</span>
+        <span>PyTorch</span><span class="marquee__dot">✦</span>
+        <span>Apache Spark</span><span class="marquee__dot">✦</span>
+        <span>LLaMA</span><span class="marquee__dot">✦</span>
+        <span>FAISS</span><span class="marquee__dot">✦</span>
+        <span>TensorFlow</span><span class="marquee__dot">✦</span>
+        <span>Snowflake</span><span class="marquee__dot">✦</span>
+        <span>Airflow</span><span class="marquee__dot">✦</span>
+        <span>AWS</span><span class="marquee__dot">✦</span>
+        <span>Delta Lake</span><span class="marquee__dot">✦</span>
+        <span>Kafka</span><span class="marquee__dot">✦</span>
+        <span>Embeddings</span><span class="marquee__dot">✦</span>
+        <span>Databricks</span><span class="marquee__dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>
+            I'm a <strong>Master of Science in Data Science</strong> candidate at Northeastern University
+            with a Computer Science engineering background and hands-on industry experience building
+            data-focused applications.
+          </p>
+          <p>
+            My work sits at the intersection of <span class="hl">data engineering</span>,
+            <span class="hl">machine learning</span>, and <span class="hl">applied GenAI</span> — designing
+            retrieval-augmented systems, benchmarking search pipelines with rigorous metrics
+            (NDCG@10, MRR, Recall@10), and engineering cloud-native data platforms that stay reliable at scale.
+          </p>
+          <p>
+            I care about systems that are not just clever but <em>measurable, grounded, and trustworthy</em>.
+          </p>
+          <div class="about__edu">
+            <div class="edu-card">
+              <div class="edu-card__top">
+                <h3>M.S. Data Science</h3>
+                <span class="edu-card__date">May 2027</span>
+              </div>
+              <p>Northeastern University, Boston, MA</p>
+              <span class="edu-card__gpa">GPA 3.5 / 4.0</span>
+            </div>
+            <div class="edu-card">
+              <div class="edu-card__top">
+                <h3>B.E. Computer Science</h3>
+                <span class="edu-card__date">2019 – 2023</span>
+              </div>
+              <p>PSNA College of Engineering &amp; Technology, India</p>
+              <span class="edu-card__gpa">GPA 8.11 / 10</span>
+            </div>
+          </div>
+        </div>
+        <aside class="about__aside reveal">
+          <div class="focus-card">
+            <h4>What I focus on</h4>
+            <ul>
+              <li><span>RAG &amp; semantic search</span> over domain documents</li>
+              <li><span>LLM fine-tuning</span> &amp; embeddings (MiniLM, DistilBERT, LLaMA)</li>
+              <li><span>Scalable ETL</span> with Spark, Kafka &amp; Airflow</li>
+              <li><span>Cloud data lakes</span> on AWS &amp; Azure</li>
+              <li><span>Rigorous evaluation</span> &amp; benchmarking</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">{ }</div>
+          <h3>Programming &amp; Databases</h3>
+          <div class="tags">
+            <span>Python</span><span>SQL</span><span>R</span><span>Java</span><span>C++</span>
+            <span>PostgreSQL</span><span>MySQL</span><span>Snowflake</span><span>MongoDB</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">⚡</div>
+          <h3>Data Engineering &amp; ETL</h3>
+          <div class="tags">
+            <span>Apache Spark</span><span>Kafka</span><span>Airflow</span><span>Hadoop</span>
+            <span>Hive</span><span>Databricks</span><span>DBT</span><span>ETL Pipelines</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">🧠</div>
+          <h3>ML &amp; AI</h3>
+          <div class="tags">
+            <span>GenAI</span><span>RAG</span><span>LLaMA</span><span>Embeddings</span>
+            <span>Semantic Search</span><span>DistilBERT</span><span>MiniLM</span><span>FAISS</span>
+            <span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>NLP</span>
+            <span>Time Series</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">☁️</div>
+          <h3>Cloud &amp; DevOps</h3>
+          <div class="tags">
+            <span>AWS (S3, Redshift, Lambda)</span><span>Azure (Synapse, Data Factory)</span>
+            <span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Git</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">📊</div>
+          <h3>Analytics &amp; Visualization</h3>
+          <div class="tags">
+            <span>Power BI</span><span>Tableau</span><span>Plotly</span><span>Pandas</span>
+            <span>NumPy</span><span>Matplotlib</span><span>Seaborn</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card__icon">🌊</div>
+          <h3>Big Data &amp; Streaming</h3>
+          <div class="tags">
+            <span>Spark Streaming</span><span>Delta Lake</span><span>Parquet</span>
+            <span>Avro</span><span>ORC</span><span>Data Lakes</span><span>Warehousing</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PIPELINE VISUAL -->
+    <section class="section" id="pipeline">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">How I Build</h2>
+      </div>
+      <p class="pipeline__lede reveal">An end-to-end view of how I move data from raw signal to grounded decision.</p>
+      <div class="pipeline reveal">
+        <div class="pipeline__stage">
+          <div class="pipeline__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+          </div>
+          <h4>Ingest</h4>
+          <p>Kafka · Airflow · S3</p>
+        </div>
+        <div class="pipeline__wire"><span class="packet"></span></div>
+        <div class="pipeline__stage">
+          <div class="pipeline__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+          </div>
+          <h4>Transform</h4>
+          <p>Spark · DBT · Delta Lake</p>
+        </div>
+        <div class="pipeline__wire"><span class="packet"></span></div>
+        <div class="pipeline__stage">
+          <div class="pipeline__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 7l8 4M8 17l8-4"/></svg>
+          </div>
+          <h4>Model</h4>
+          <p>PyTorch · RAG · Embeddings</p>
+        </div>
+        <div class="pipeline__wire"><span class="packet"></span></div>
+        <div class="pipeline__stage">
+          <div class="pipeline__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17l6-6 4 4 6-7"/><path d="M4 21h16"/></svg>
+          </div>
+          <h4>Evaluate &amp; Serve</h4>
+          <p>NDCG@10 · MRR · Streamlit</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section__head reveal">
+        <span class="section__index">04</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__top">
+              <h3>Data-Focused Application Developer</h3>
+              <span class="timeline__date">Nov 2023 – Jun 2024</span>
+            </div>
+            <p class="timeline__org">NM Infotech Solutions · Madurai, India</p>
+            <ul class="timeline__points">
+              <li>Queried and analyzed application data with <strong>SQL</strong> to identify performance bottlenecks and improve system efficiency.</li>
+              <li>Wrote joins/aggregations to extract insights and performed <strong>feature engineering</strong> for ML-driven performance analysis.</li>
+              <li>Extracted and processed backend data using <strong>Python &amp; Pandas</strong> for performance optimization and issue diagnosis.</li>
+              <li>Developed <strong>anomaly detection</strong> models with scikit-learn over logs and DB records, enhancing system reliability.</li>
+              <li>Visualized insights in <strong>Power BI</strong> to drive data-informed development and planning decisions.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__index">05</span>
+        <h2 class="section__title">Selected Projects</h2>
+      </div>
+
+      <div class="projects">
+        <!-- Featured -->
+        <article class="project project--featured reveal">
+          <div class="project__badge">Featured · Published Research</div>
+          <h3 class="project__title">Fin Search — Intent-Aware Financial Document Intelligence</h3>
+          <p class="project__org">Northeastern University</p>
+          <p class="project__desc">
+            An end-to-end <strong>RAG platform</strong> over 41 domain-specific financial PDFs delivering
+            grounded, cited question answering. I benchmarked BM25, dense, hybrid and reranked retrieval
+            pipelines, fine-tuned MiniLM components, built an intent classifier for query routing, and
+            deployed a Streamlit chatbot with role-based access control and personalized context injection.
+          </p>
+          <ul class="project__highlights">
+            <li>Benchmarked retrieval with <strong>NDCG@10, MRR, Recall@10</strong></li>
+            <li>Fine-tuned <strong>MiniLM</strong> embeddings &amp; banking intent classifier</li>
+            <li><strong>RBAC</strong> + personalized context for multiple financial roles</li>
+          </ul>
+          <div class="tags tags--accent">
+            <span>RAG</span><span>PyTorch</span><span>TensorFlow</span><span>MiniLM</span>
+            <span>Hybrid Retrieval</span><span>Streamlit</span><span>RBAC</span>
+          </div>
+          <a class="project__link" href="https://www.researchgate.net/publication/403975738_FinSearch_Intent-Aware_Financial_Document_Intelligence_Using_Hybrid_Retrieval_Fine-Tuned_Embeddings_and_Role-Specific_Response_Generation" target="_blank" rel="noopener">
+            Read the publication
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </article>
+
+        <article class="project reveal">
+          <h3 class="project__title">Semantic Resume Matching System</h3>
+          <p class="project__desc">
+            A retrieval-augmented pipeline using <strong>LLaMA</strong>, <strong>FAISS</strong> indexing and
+            semantic search to align resumes with job descriptions — with interpretable match explanations.
+          </p>
+          <ul class="project__highlights">
+            <li><strong>+40%</strong> relevance via iterative feature engineering</li>
+            <li>Interpretable, consistent match explanations</li>
+          </ul>
+          <div class="tags">
+            <span>LLaMA</span><span>FAISS</span><span>Semantic Search</span><span>Python</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <h3 class="project__title">Toxicity Detection in Game Chats</h3>
+          <p class="project__desc">
+            A fine-tuned <strong>DistilBERT</strong> classifier for high-volume multiplayer chat, with
+            preprocessing, tokenization and batch inference over scalable S3 ingestion.
+          </p>
+          <ul class="project__highlights">
+            <li><strong>0.88 F1-score</strong> on moderation</li>
+            <li><strong>+35%</strong> moderation throughput</li>
+          </ul>
+          <div class="tags">
+            <span>DistilBERT</span><span>PyTorch</span><span>NLP</span><span>AWS S3</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <h3 class="project__title">Cloud-Native Delta Lake Platform</h3>
+          <p class="project__desc">
+            A cloud data platform integrating <strong>AWS Glue, S3, Redshift &amp; Delta Lake</strong> for
+            scalable ingestion and transformation of structured and unstructured data.
+          </p>
+          <ul class="project__highlights">
+            <li><strong>ACID</strong> compliance via Delta transaction logs</li>
+            <li>Governed access with <strong>IAM</strong> policies</li>
+          </ul>
+          <div class="tags">
+            <span>AWS Glue</span><span>Delta Lake</span><span>Redshift</span><span>S3</span>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <h3 class="project__title">Hourly Energy Demand Forecasting</h3>
+          <p class="project__desc">
+            <strong>Time-series &amp; ML</strong> forecasting models built on 145,000+ observations with
+            20+ engineered temporal and lag features for short-horizon prediction.
+          </p>
+          <ul class="project__highlights">
+            <li><strong>145K+</strong> observations modeled</li>
+            <li><strong>20+</strong> temporal/lag features engineered</li>
+          </ul>
+          <div class="tags">
+            <span>Time Series</span><span>Feature Engineering</span><span>Forecasting</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="contact reveal">
+        <span class="section__index">06</span>
+        <h2 class="contact__title">Let's build something <span class="gradient-text">measurable</span>.</h2>
+        <p class="contact__lede">
+          I'm open to internships, research collaborations and conversations about data, ML and applied AI.
+        </p>
+        <a href="mailto:josephabraham.k@northeastern.edu" class="contact__email">
+          josephabraham.k@northeastern.edu
+        </a>
+        <div class="contact__links">
+          <a href="mailto:josephabraham.k@northeastern.edu" class="btn btn--primary">Email me</a>
+          <a href="tel:+18578675416" class="btn btn--ghost">(857) 867-5416</a>
+        </div>
+        <div class="contact__socials">
+          <a href="https://www.linkedin.com/in/kirubhaharanjoseph" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="dot">•</span>
+          <a href="https://github.com/J-Kirubhaharan" target="_blank" rel="noopener">GitHub</a>
+          <span class="dot">•</span>
+          <a href="Kirubhaharan_Resume_New.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kirubhaharan Joseph Abraham · Boston, MA</p>
+    <p class="footer__built">Designed &amp; built with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
